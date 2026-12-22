@@ -1,0 +1,5 @@
+logged_at_utc,game_id,gameday,away,home,model_home_margin,book_home_margin,total_line,gap,model_side,flagged,final_away,final_home,su_correct,ats_result
+2026-12-22 18:48,2026_16_HOU_PHI,2026-12-24,HOU,PHI,-4.9,-7.0,36.5,2.1,home,False,,,,
+2026-12-22 18:48,2026_16_BUF_DEN,2026-12-25,BUF,DEN,-2.0,-3.0,52.5,1.0,home,False,,,,
+2026-12-22 18:48,2026_16_GB_CHI,2026-12-25,GB,CHI,5.6,3.5,48.5,2.1,home,False,,,,
+2026-12-22 18:48,2026_16_LA_SEA,2026-12-25,LA,SEA,5.9,3.5,40.5,2.4,home,False,,,,
